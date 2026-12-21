@@ -4,7 +4,7 @@
 
 package:
   name: r-sbtools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: d2cb549d7272748831e42fa003de423bfebe0d5dd0e3617054b43a592f1f5711
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
